@@ -15,9 +15,9 @@ persons_df: Optional[pd.DataFrame] = None
 def load_data():
     """Load CSV data into pandas DataFrames"""
     global sessions_df, persons_df
-    
-    base_path = Path(__file__).parent.parent
-    
+
+    base_path = Path(__file__).parent / Path("data")
+
     # Load conference sessions
     sessions_path = base_path / "conference_sessions.csv"
     sessions_df = pd.read_csv(sessions_path)
